@@ -45,13 +45,19 @@ Proyek ini dibangun dengan **Clean Architecture** tanpa dependensi eksternal (pu
 
 ## 🚀 Cara Penggunaan / Pemanggilan
 
-### 1. Tambahkan ke `Cargo.toml`
+### 1. Instalasi Package
 
-Jika menggunakan langsung dari GitHub:
+**Via CLI (`cargo add`):**
+
+```powershell
+cargo add rbac-menu --git https://github.com/HumaCode/rust-rbac-menu.git --tag v0.1.0
+```
+
+**Atau tambahkan langsung ke `Cargo.toml`:**
 
 ```toml
 [dependencies]
-rbac-menu = { git = "https://github.com/HumaCode/rust-rbac-menu.git" }
+rbac-menu = { git = "https://github.com/HumaCode/rust-rbac-menu.git", tag = "v0.1.0" }
 ```
 
 ### 2. Contoh Pemanggilan di Kode Rust
