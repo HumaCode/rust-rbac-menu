@@ -1,0 +1,1 @@
+# rust-rbac-menu
